@@ -1,0 +1,136 @@
+# =========================================================
+# CORE DISTRACTION & INSTALLER BLOCKLIST
+# =========================================================
+
+# --- Discord ---
+0.0.0.0 discord.com
+0.0.0.0 www.discord.com
+0.0.0.0 discord.gg
+0.0.0.0 discordapp.com
+0.0.0.0 discordapp.net
+
+# --- Steam ---
+0.0.0.0 steampowered.com
+0.0.0.0 www.steampowered.com
+0.0.0.0 store.steampowered.com
+0.0.0.0 steamcommunity.com
+0.0.0.0 steamcontent.com
+0.0.0.0 steamstatic.com
+
+# --- Epic Games Store ---
+0.0.0.0 epicgames.com
+0.0.0.0 www.epicgames.com
+0.0.0.0 store.epicgames.com
+
+# --- Battle.net / Blizzard ---
+0.0.0.0 battle.net
+0.0.0.0 www.battle.net
+0.0.0.0 blizzard.com
+
+# --- Roblox ---
+0.0.0.0 roblox.com
+0.0.0.0 www.roblox.com
+
+# --- Twitch ---
+0.0.0.0 twitch.tv
+0.0.0.0 www.twitch.tv
+
+# =========================================================
+# MINECRAFT AUTH, MULTIPLAYER & LAUNCHER
+# =========================================================
+
+# --- Official Sites & Launcher Downloads ---
+0.0.0.0 minecraft.net
+0.0.0.0 www.minecraft.net
+0.0.0.0 launcher.mojang.com
+
+# --- Account Authentication & Session Services ---
+0.0.0.0 authserver.mojang.com
+0.0.0.0 sessionserver.mojang.com
+0.0.0.0 api.mojang.com
+0.0.0.0 account.mojang.com
+0.0.0.0 login.live.com
+
+# --- Minecraft Realms & Telemetry ---
+0.0.0.0 pocketrealms.mojang.com
+0.0.0.0 telemetry.mojang.com
+
+
+# =========================================================
+# MAGIC: THE GATHERING DECKBUILDING & HUB SITES
+# =========================================================
+
+# --- Moxfield ---
+0.0.0.0 moxfield.com
+0.0.0.0 www.moxfield.com
+0.0.0.0 api.moxfield.com
+
+# --- Archidekt ---
+0.0.0.0 archidekt.com
+0.0.0.0 www.archidekt.com
+0.0.0.0 api.archidekt.com
+
+# --- EDHREC ---
+0.0.0.0 edhrec.com
+0.0.0.0 www.edhrec.com
+0.0.0.0 json.edhrec.com
+
+# --- Scryfall (The main card database powering deckbuilders) ---
+0.0.0.0 scryfall.com
+0.0.0.0 www.scryfall.com
+0.0.0.0 api.scryfall.com
+
+# --- MTGGoldfish ---
+0.0.0.0 mtggoldfish.com
+0.0.0.0 www.mtggoldfish.com
+
+# --- TCGplayer (Heavy time sink for price checking / cart brewing) ---
+0.0.0.0 tcgplayer.com
+0.0.0.0 www.tcgplayer.com
+
+# --- Deckstats & TopDecked ---
+0.0.0.0 deckstats.net
+0.0.0.0 www.deckstats.net
+0.0.0.0 topdecked.com
+0.0.0.0 www.topdecked.com
+
+# =========================================================
+# MAGIC: THE GATHERING - OFFICIAL & ARENA DOMAINS
+# =========================================================
+
+# --- Secret Lair & Official Wizards Store/Database ---
+0.0.0.0 secretlair.wizards.com
+0.0.0.0 gatherer.wizards.com
+0.0.0.0 magic.wizards.com
+0.0.0.0 myaccounts.wizards.com
+
+# --- MTG Arena Client & Authentication ---
+0.0.0.0 mtgarena.com
+0.0.0.0 www.mtgarena.com
+0.0.0.0 client.mtgarena.com
+0.0.0.0 arena.wizards.com
+
+# --- MTG Arena Matchmaking, Asset CDN, & Logins ---
+# (Blocking these stops the client from downloading assets, logging in, or connecting to matches)
+0.0.0.0 magicservice.wizards.com
+0.0.0.0 mtgarena-gold-client.wizards.com
+0.0.0.0 produce.mtgarena.wizards.com
+0.0.0.0 arena-assets.wizards.com
+
+# =========================================================
+# ADDITIONAL MTG COMMUNITY & BREWING SITES
+# =========================================================
+
+# --- Untapped.gg (Major Arena deck/stat tracker) ---
+0.0.0.0 untapped.gg
+0.0.0.0 www.untapped.gg
+
+# --- MTGStocks (Financial tracking / spec rabbit hole) ---
+0.0.0.0 mtgstocks.com
+0.0.0.0 www.mtgstocks.com
+
+# --- CardKingdom / ChannelFireball (Major retailers) ---
+0.0.0.0 cardkingdom.com
+0.0.0.0 www.cardkingdom.com
+0.0.0.0 channelfireball.com
+0.0.0.0 www.channelfireball.com
